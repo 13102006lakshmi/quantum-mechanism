@@ -1,0 +1,13 @@
+import math
+
+# Constants
+h = 6.626e-34      # Planck's constant (J.s)
+m = 9.11e-31       # Mass of electron (kg)
+L = 1e-9           # Length of box (m)
+
+n = int(input("Enter quantum number (n): "))
+
+# Energy formula
+E = (n**2 * h**2) / (8 * m * L**2)
+
+print("Energy Level =", E, "Joules")
